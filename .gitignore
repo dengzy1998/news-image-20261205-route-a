@@ -1,0 +1,8 @@
+BUILD-BRIEF.md
+codex-build.log
+out/
+check-300px.png
+__pycache__/
+.agents/
+.aws/
+.codex/
