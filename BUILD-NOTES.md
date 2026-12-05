@@ -48,10 +48,16 @@
   no garbled text, no overlapping elements. Card bodies are single lines that
   end with an ellipsis where the copy exceeds the cell — deliberate, clean
   truncation, not garbling.
-- Kit local checks (`cli/makefun.mjs check`): first attempt refused — the
-  workdir was not yet a git repository. Re-run after `git init` + first
-  commit; the full transcript-gated check is the coordinator's step at
-  submission (transcripts bundle).
+- Kit local checks (`cli/makefun.mjs check`, run 2026-12-05 ~09:05 CST on
+  commit 5d5edb7, no transcripts): 4 passed, 1 failed, 14 skipped,
+  5 checked at submission. Passed: competition_open, snapshot (10 files,
+  225,530 bytes, within caps), license_osi (MIT), entrypoint (main.ts /
+  node22). Failed: transcripts_present only — no transcripts uploaded;
+  bundling is the coordinator's step at submission (this route does not
+  submit). The 5 at-submission items (repo_public, repo_owner, repo_created_
+  after_open, commit_in_repo, duplicate_snapshot) are verified at submit
+  time; repo is PUBLIC, created 2026-12-05T00:26:36Z (after the 00:00Z open),
+  commit 5d5edb7 is pushed, .makefun/owner.json is in the repo.
 - Build route: code built through the Xingchi Codex profile first (session
   01a2438e-18ff-7313-bd37-e5224faa5ccd, log in
   ~/.codex/sessions/2026/12/05/rollout-2026-12-05T00-15-15-01a2438e-18ff-7313-bd37-e5224faa5ccd.jsonl).
